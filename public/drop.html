@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TRHS Drop Detail</title>
+    <link rel="stylesheet" href="/styles/trhs.css">
+</head>
+<body>
+
+<div class="trhs-card" style="max-width:600px; margin:40px auto;">
+    <h1 id="title">Loading...</h1>
+    <div class="trhs-divider"></div>
+    <div class="trhs-img-frame">
+        <img id="image" src="" style="width:100%; border-radius:10px;">
+    </div>
+    <p id="description" style="margin-top:20px;">Loading description...</p>
+</div>
+
+<script>
+// Pull drop ID from query string
+const params = new URLSearchParams(window.location.search);
+const id = params.get("id");
+
+// Load drop data
+fetch(`/api/drop/${id}`)
+  .then(res => res.json())
+  .then(drop => {
+      document.getElementById("title").textContent = drop.title;
+      document.getElementById("description").textContent = drop.description;
+      document.getElementById("image").src = drop.image;
+  })
+  .catch(() => {
+      document.getElementById("title").textContent = "Drop Not Found";
+  });
+</script>
+
+</body>
+</html>

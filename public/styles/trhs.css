@@ -1,0 +1,86 @@
+/* ============================================
+   TRHS DESIGN SYSTEM — Neon Dark UI Framework
+   ============================================ */
+
+/* Base Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Colors */
+:root {
+    --trhs-bg: #0a0a0a;
+    --trhs-card: #141414;
+    --trhs-text: #e0e0e0;
+    --trhs-accent: #7df9ff;
+    --trhs-accent-soft: rgba(125, 249, 255, 0.35);
+    --trhs-accent-glow: rgba(0, 255, 255, 0.5);
+}
+
+/* Global */
+body {
+    background: var(--trhs-bg);
+    color: var(--trhs-text);
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.5;
+}
+
+h1, h2, h3 {
+    color: var(--trhs-accent);
+    text-shadow: 0 0 15px var(--trhs-accent-glow);
+}
+
+a {
+    color: var(--trhs-accent);
+    text-decoration: none;
+}
+
+/* TRHS Neon Button */
+.trhs-btn {
+    padding: 10px 18px;
+    background: rgba(0,255,255,0.1);
+    border: 1px solid rgba(0,255,255,0.35);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all .25s ease;
+}
+.trhs-btn:hover {
+    background: rgba(0,255,255,0.3);
+    box-shadow: 0 0 15px rgba(0,255,255,0.6);
+}
+
+/* Card Containers */
+.trhs-card {
+    background: var(--trhs-card);
+    border-radius: 14px;
+    padding: 20px;
+    border: 1px solid rgba(0,255,255,0.2);
+    box-shadow: 0 0 25px rgba(0,255,255,0.15);
+}
+
+/* Neon Image Frame */
+.trhs-img-frame {
+    border-radius: 12px;
+    padding: 6px;
+    box-shadow: 0 0 25px rgba(0,255,255,0.4);
+    background: rgba(0,255,255,0.1);
+}
+
+/* Layout Grid */
+.trhs-grid {
+    display: grid;
+    gap: 24px;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+
+/* Glow Divider */
+.trhs-divider {
+    height: 2px;
+    width: 100%;
+    background: rgba(0,255,255,0.35);
+    margin: 20px 0;
+    box-shadow: 0 0 10px rgba(0,255,255,0.6);
+}

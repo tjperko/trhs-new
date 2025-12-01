@@ -1,25 +1,40 @@
+// ===============================================
+// TRHS-NEW SERVER (clean, stable Express 4 build)
+// ===============================================
+
 const express = require('express');
 const path = require('path');
 const app = express();
 
-// Simple request logger
+// -----------------------------------------------
+// SIMPLE REQUEST LOGGER
+// -----------------------------------------------
 app.use((req, res, next) => {
     console.log(`[TRHS-NEW] ${req.method} ${req.url}`);
     next();
 });
 
-// Serve static files from public/
+// -----------------------------------------------
+// STATIC FILES (public/)
+// -----------------------------------------------
 app.use(express.static(path.join(__dirname, 'public')));
 
-// API routing
+// -----------------------------------------------
+// API ROUTES
+// -----------------------------------------------
 app.use('/api', require('./src/routes/api'));
 
-// Fallback route for SPA-style behavior
-app.get('*', (req, res) => {
-    res.sendFile(path.join(__dirname, 'public/index.html'));
+// -----------------------------------------------
+// CATCH-ALL FALLBACK ROUTE (SAFE FOR EXPRESS 4/5)
+// -----------------------------------------------
+app.use((req, res) => {
+    res.sendFile(path.join(__dirname, 'public', 'index.html'));
 });
 
-// Start server
-app.listen(3000, () => {
-    console.log('TRHS-NEW is running on port 3000');
+// -----------------------------------------------
+// START SERVER
+// -----------------------------------------------
+const PORT = 3000;
+app.listen(PORT, () => {
+    console.log(`TRHS-NEW server running on port ${PORT}`);
 });
