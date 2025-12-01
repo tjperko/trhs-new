@@ -1,0 +1,55 @@
+<div class="trhs-card-module">
+    <div class="trhs-card-frame">
+        <div class="card-slot">
+            <!-- Drop your card image here -->
+            <img src="/assets/placeholder-card.png" alt="Card Placeholder" class="card-image">
+        </div>
+    </div>
+</div>
+
+<style>
+.trhs-card-module {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+.trhs-card-frame {
+    width: 350px;
+    height: 500px;
+    border-radius: 20px;
+    padding: 10px;
+    background: linear-gradient(145deg, #0a0a0a, #1b1b1b);
+    box-shadow:
+        0 0 25px rgba(0, 255, 255, 0.4),
+        0 0 60px rgba(0, 255, 255, 0.2),
+        0 0 120px rgba(0, 255, 255, 0.15);
+    position: relative;
+}
+
+.card-slot {
+    width: 100%;
+    height: 100%;
+    border-radius: 16px;
+    background: rgba(20, 20, 20, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.card-image {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 12px;
+    box-shadow:
+        0 0 20px rgba(0, 255, 255, 0.3),
+        0 0 40px rgba(0, 255, 255, 0.2);
+    transition: transform 0.25s ease-in-out;
+}
+
+.card-image:hover {
+    transform: scale(1.05);
+}
+</style>
