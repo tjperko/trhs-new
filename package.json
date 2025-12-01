@@ -1,16 +1,13 @@
 {
   "name": "trhs-new",
   "version": "1.0.0",
-  "description": "",
+  "description": "TRHS New Droplet Deployment - Auto Updated by Web Dev Agent",
   "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "start": "node server.js",
+    "dev": "nodemon server.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
-    "express": "^5.2.0"
+    "express": "^4.19.0"
   }
 }
