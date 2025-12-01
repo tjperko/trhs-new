@@ -1,0 +1,29 @@
+{
+  "featured": {
+    "id": "today",
+    "title": "Neon Parallel Spotlight",
+    "description": "Today’s featured neon card drop.",
+    "image": "/assets/placeholder-card.png"
+  },
+
+  "drops": [
+    {
+      "id": 1,
+      "title": "Drop #1",
+      "description": "A sample placeholder drop.",
+      "image": "/assets/placeholder-card.png"
+    },
+    {
+      "id": 2,
+      "title": "Drop #2",
+      "description": "Replace with real TRHS content.",
+      "image": "/assets/placeholder-card.png"
+    },
+    {
+      "id": 3,
+      "title": "Drop #3",
+      "description": "These can be updated automatically.",
+      "image": "/assets/placeholder-card.png"
+    }
+  ]
+}
